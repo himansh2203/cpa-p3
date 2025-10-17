@@ -1,0 +1,15 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { Provider } from "react-redux"; // Import Provider
+import store from "./store"; // Import your Redux store
+import App from "./App"; // Your root component
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <React.StrictMode>
+    {/* Wrap your application with Provider */}
+    <Provider store={store}>
+      <App />
+    </Provider>
+  </React.StrictMode>
+);
